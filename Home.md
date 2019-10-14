@@ -1,0 +1,2 @@
+# Pixy2JavaAPI
+The Pixy2JavaAPI is a complete Java port of the original C++ Arduino code for interfacing with the Pixy2. This code is specifically designed to be run on a National Instruments RoboRIO, such as during FIRST Robotics competitions, but can be easily extended to run on any platform, as long as it runs Java.
