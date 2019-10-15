@@ -2,7 +2,7 @@ First create a Pixy2 camera object with `Pixy2 pixy = Pixy2.createInstance(link)
 
 The Pixy2 can now be called on with the various provided methods as outlined in the documentation included in the code and on the Pixy2 website.
 
-[Latest Javadocs](https://ci.otake.pw/job/Pixy2JavaAPI/javadoc/overview-summary.html)
+[Latest Javadocs](https://ci.otake.pw/job/Pixy2JavaAPI/javadoc/index.html?overview-tree.html)
 
 ## Examples
 ### Turning on the LEDs
