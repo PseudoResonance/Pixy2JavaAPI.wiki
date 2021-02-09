@@ -42,7 +42,7 @@ public class PixyCameraExample {
 		if (blockCount <= 0) {
 			return null; // If blocks were not found, stop processing
 		}
-		ArrayList<Block> blocks = pixy.getCCC().getBlocks(); // Gets a list of all blocks found by the Pixy2
+		ArrayList<Block> blocks = pixy.getCCC().getBlockCache(); // Gets a list of all blocks found by the Pixy2
 		Block largestBlock = null;
 		for (Block block : blocks) { // Loops through all blocks and finds the widest one
 			if (largestBlock == null) {
